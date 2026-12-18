@@ -18,7 +18,6 @@
 
 ### Connect With Me
 - LinkedIn: www.linkedin.com/in/anuska-halder-a38298457 (#)
--
 
 <!--
 **anuskahalder25-svg/anuskahalder25-svg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
